@@ -1,0 +1,13 @@
+# Ignore build output
+/target/
+
+# IDE files
+/.classpath
+/.project
+/.settings/
+/.idea/
+/*.iml
+
+# OS-specific
+.DS_Store
+Thumbs.db
